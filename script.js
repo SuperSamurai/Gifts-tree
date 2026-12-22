@@ -1,11 +1,9 @@
 const firebaseConfig = {
-  apiKey: "AIzaSyC25dTzfyOjxr1mcTOyle2MsU89HjvMC_w",
-  authDomain: "giftingtree-fc1e6.firebaseapp.com",
-  databaseURL: "https://giftingtree-fc1e6-default-rtdb.europe-west1.firebasedatabase.app",
-  projectId: "giftingtree-fc1e6",
-  storageBucket: "giftingtree-fc1e6.firebasestorage.app",
-  messagingSenderId: "489661595702",
-  appId: "1:489661595702:web:2be0a92d9d14525a079897"
+    apiKey: "PASTE_YOUR_VALUE_HERE",
+    authDomain: "PASTE_YOUR_VALUE_HERE",
+    databaseURL: "PASTE_YOUR_VALUE_HERE",
+    projectId: "PASTE_YOUR_VALUE_HERE",
+    appId: "PASTE_YOUR_VALUE_HERE"
 };
 
 firebase.initializeApp(firebaseConfig);
