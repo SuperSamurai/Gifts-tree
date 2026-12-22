@@ -2,7 +2,7 @@
 
 A simple interactive web page where visitors can leave gifts and messages on a Christmas tree. Gifts are saved using Firebase Realtime Database, so anyone who visits the page can see them and click any gift to read its message.
 
-![Gifting Tree screenshot](screenshot.png)
+![Gifting Tree screenshot](<img width="1535" height="702" alt="screenshot" src="https://github.com/user-attachments/assets/74dc72b7-981b-42cd-960c-be6d3373ec27" />)
 
 ## What It Does
 
